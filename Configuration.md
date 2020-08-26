@@ -6,7 +6,7 @@ Example configuration to map `ijkl` keys to act as arrow keys while `Caps Lock` 
    ````python
    # config.py
    from combination import Combination
-   from keys import *
+   from key import *
    from mapping import Mapping
    
    mappings = [
@@ -19,7 +19,7 @@ Example configuration to map `ijkl` keys to act as arrow keys while `Caps Lock` 
  * Using `bind` method:
    ````python
    # config.py
-   from keys import *
+   from key import *
    
    from mapping import Mapping
      
@@ -37,7 +37,7 @@ Example configuration to map `ijkl` keys to act as arrow keys while `Caps Lock` 
  * Using `bind` method and providing full keyboard layout (preferred for "layer mappings"):
    ````python
    # config.py
-   from keys import *
+   from key import *
    
    from mapping import Mapping
    
@@ -53,12 +53,12 @@ Example configuration to map `ijkl` keys to act as arrow keys while `Caps Lock` 
        ],
        [],
        [
-           NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO,
-           NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO,
-           NO, NO, NO, NO, NO, NO, NO, NO, UP, NO, NO, NO, NO, NO, NO, NO, NO,
-           NO, NO, NO, NO, NO, NO, NO, LEFT, DOWN, RIGHT, NO, NO, NO,
-           NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO, NO,
-           NO, NO, NO, NO, NO, NO, NO, NO, NO, NO,
+           KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
+           KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
+           KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, UP, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
+           KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, LEFT, DOWN, RIGHT, KC_NO, KC_NO, KC_NO,
+           KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
+           KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO, KC_NO,
        ]
    )
    ````
