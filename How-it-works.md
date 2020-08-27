@@ -1,16 +1,14 @@
-### How it works
-KBMAP use [python-evdev](https://github.com/gvalkov/python-evdev) to communicate with input devices.
+# How it works
+KBMAP uses [evdev](https://en.wikipedia.org/wiki/Evdev) - a Linux input event interface.
+There is python binding for evdev library: [python-evdev](https://python-evdev.readthedocs.io/en/latest/).
 
-Setup:
- 1. Find device with specified name
- 2. [Grab](https://python-evdev.readthedocs.io/en/latest/apidoc.html?highlight=grab#evdev.device.InputDevice.grab) it
- 3. Create [uinput](https://python-evdev.readthedocs.io/en/latest/apidoc.html#module-evdev.uinput) device that will [write](https://python-evdev.readthedocs.io/en/latest/apidoc.html#evdev.eventio.EventIO.write) mapped keystrokes
- 4. Listen for input keyboard events
- 5. Handle them
+Algorithm:
+1. Find a target device by name (specified with DEVICE_NAME argument)
+2. Create new [uinput device](https://python-evdev.readthedocs.io/en/latest/apidoc.html#module-evdev.uinput) (kind of a virtual input device) with specified name (--name option)
+3. [Grab](https://python-evdev.readthedocs.io/en/latest/apidoc.html?highlight=grab#evdev.device.InputDevice.grab) target device (so only KBMAP process receive input events)
+4. Listen for key events from target device
+5. Perform remapping based on config file (specified with CONFIG_PATH argument)
+6. Dispatch events through created uinput device
 
-Handling keystroke:
- 1. Receive key event (`EV_KEY`)
- 2. Get other active keys (aka. modifiers) and create `Combination`
- 3. Match combination with configured mappings
- - If match with any: pass mapped combination to `uinput` with currently pressed modifiers
- - If not matched with any: pass it directly to `uinput`
+<!--TODO: mapping algorithm-->
+

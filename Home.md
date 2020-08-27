@@ -1,7 +1,8 @@
 Welcome to the KBMAP wiki!
 
 # Table of contents
- * [Home](Home.md)
- * [Configuration](Configuration.md)
- * [How it works](How-it-works.md)
- * [Key names](Key-names.md)
+ * [Home](https://github.com/ivanjermakov/kbmap/wiki)
+ * [Features](https://github.com/ivanjermakov/kbmap/wiki/Features)
+ * [Configuration](https://github.com/ivanjermakov/kbmap/wiki/Configuration)
+ * [How it works](https://github.com/ivanjermakov/kbmap/wiki/How-it-works)
+ * [Key names](https://github.com/ivanjermakov/kbmap/wiki/Key-names)
