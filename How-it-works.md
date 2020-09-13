@@ -10,5 +10,5 @@ Algorithm:
 5. Perform remapping based on config file (specified with CONFIG_PATH argument)
 6. Dispatch events through created uinput device
 
-<!--TODO: mapping algorithm-->
+More about mapping algorithm and KBMAP in [Hacking](https://github.com/ivanjermakov/kbmap/wiki/Hacking) section.
 
